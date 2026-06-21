@@ -1447,40 +1447,135 @@ export default function App() {
       </section>
 
       {/* REASSURANCE SECTION INSTEAD OF TESTIMONIALS */}
-      <section className="py-24 px-4 bg-white border-t border-b border-slate-205">
-        <div className="max-w-5xl mx-auto text-center">
-          <span className="text-blue-600 font-extrabold text-xs uppercase tracking-widest bg-blue-50 px-3 py-1.5 rounded-full border border-blue-200/40">
-            NDIS Accountability Goal
-          </span>
-          <h2 className="font-display font-extrabold text-3xl md:text-4xl text-slate-950 mt-4 leading-tight tracking-tight uppercase">
-            Our Commitments as Your Support Coordinator
-          </h2>
-          <p className="text-slate-600 mt-3 max-w-xl mx-auto text-xs md:text-sm leading-relaxed">
-            We adhere strictly to NDIS Code of Conduct and coordinate responsibly. Here is what we promise:
-          </p>
+      <section className="py-24 px-4 bg-gradient-to-b from-white to-slate-50 border-t border-b border-slate-200/60 relative overflow-hidden">
+        {/* Decorative compliance subtle glow */}
+        <div className="absolute top-1/4 right-1/4 w-[40rem] h-[40rem] bg-indigo-50/20 rounded-full blur-[130px] pointer-events-none -z-10"></div>
 
-          <div className="grid sm:grid-cols-3 gap-8 mt-16 text-left">
-            <div className="bg-slate-50/60 p-6 md:p-8 rounded-2xl border border-slate-100 hover:border-blue-105 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group">
-              <div>
-                <span className="text-emerald-500 font-display font-extrabold text-2xl bg-emerald-50 w-10 h-10 rounded-xl flex items-center justify-center">#1</span>
-                <h4 className="font-display font-extrabold text-slate-900 mt-5 mb-2 text-base">Transparent Budgeting Support</h4>
-                <p className="text-xs md:text-sm text-slate-500 leading-relaxed">No double-booking or obscure billing. Every transaction booked on your behalf receives comprehensive documentation oversight.</p>
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <span className="text-blue-600 font-extrabold text-xs uppercase tracking-widest bg-blue-100/60 border border-blue-200/50 px-4 py-1.5 rounded-full inline-block">
+              Official Regulatory Compliance
+            </span>
+            <h2 className="font-display font-extrabold text-3xl md:text-5xl text-slate-950 mt-4 leading-tight tracking-tight uppercase">
+              Commitments & NDIS Code Compliance
+            </h2>
+            <p className="text-slate-600 mt-3 text-sm md:text-base leading-relaxed">
+              We practice safe, ethical support coordination, fully aligned with the NDIS Quality and Safeguards Commission guidelines.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start mt-12">
+            
+            {/* Left side: Compliance and Code of Conduct details */}
+            <div className="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-[0_20px_50px_rgba(30,41,59,0.04)] relative overflow-hidden group">
+              <div className="absolute -top-10 -right-10 w-24 h-24 bg-blue-500/5 rounded-full blur-2xl"></div>
+              
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-6 mb-6">
+                <div>
+                  <div className="inline-flex items-center gap-1.5 bg-blue-50 border border-blue-200/30 text-blue-800 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md tracking-wider">
+                    <ShieldCheck size={12} className="text-blue-600 shrink-0" />
+                    Unregistered NDIS Provider
+                  </div>
+                  <h3 className="font-display font-extrabold text-slate-900 text-lg md:text-2xl tracking-tight mt-2">
+                    Declaration of Compliance Status
+                  </h3>
+                  <p className="text-[11px] text-slate-500 mt-1 uppercase font-extrabold tracking-wider">
+                    PROVIDER REGISTER NO. 4050174610
+                  </p>
+                </div>
+                
+                <div className="bg-slate-50 border border-slate-200/60 rounded-xl p-3 text-center sm:text-right shrink-0">
+                  <span className="text-[10px] text-slate-400 block font-bold uppercase tracking-wider font-sans">Eligible Schemes</span>
+                  <span className="text-xs font-extrabold text-slate-800 block mt-0.5">Plan-Managed</span>
+                  <span className="text-xs font-extrabold text-slate-800 block">Self-Managed</span>
+                </div>
               </div>
-            </div>
-            <div className="bg-slate-50/60 p-6 md:p-8 rounded-2xl border border-slate-100 hover:border-blue-105 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group">
-              <div>
-                <span className="text-sky-500 font-display font-extrabold text-2xl bg-sky-50 w-10 h-10 rounded-xl flex items-center justify-center">#2</span>
-                <h4 className="font-display font-extrabold text-slate-900 mt-5 mb-2 text-base">Zero Locked Support Contracts</h4>
-                <p className="text-xs md:text-sm text-slate-500 leading-relaxed">We provide absolute flexibility. If you are not satisfied with our support coordination direction, exit safely with standard notice.</p>
+
+              <div className="space-y-4">
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  As an independent, unregistered provider, <strong>Support Coordination Services (Chander Mohan)</strong> operates transparently inside WA. Under NDIS Quality and Safeguards Commission rules, we work directly with self-managed and plan-managed participants, avoiding agency-restricted queue delays to deliver rapid, personalized outcomes.
+                </p>
+                
+                <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                  <h4 className="text-[11px] font-extrabold uppercase tracking-wider text-slate-600 mb-3 flex items-center gap-2">
+                    <CheckCircle2 size={14} className="text-blue-600" />
+                    Strict Adherence to NDIS Code of Conduct Rules
+                  </h4>
+                  <ul className="grid sm:grid-cols-2 gap-2.5 text-[11px] text-slate-500 font-medium">
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Respect freedom of rights, personal choice, and self-determination</span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Respect and safeguard participant privacy & dignity</span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Deliver supports competently & safely with expert skill</span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Act with total honesty, integrity & transparency</span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Zero tolerance for violence, abuse, neglect, or harm</span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="text-blue-550 shrink-0 select-none font-bold">•</span>
+                      <span>Proactively raise safety concerns and manage risks</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="pt-3 border-t border-slate-105 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+                  <p className="text-slate-400 font-medium leading-relaxed max-w-sm text-[11px]">
+                    Have feedback or want to raise a concern under the NDIS code? You can contact the NDIS Quality and Safeguards Commission directly.
+                  </p>
+                  <a 
+                    href="https://www.ndiscommission.gov.au/about/complaints"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-slate-50 border border-slate-200 hover:border-blue-500/20 hover:bg-blue-50/30 text-blue-800 text-[11px] font-extrabold uppercase px-3 py-2 rounded-lg flex items-center gap-1 shrink-0 transition-all font-sans"
+                  >
+                    <span>NDIS Complaints</span>
+                    <ExternalLink size={12} strokeWidth={2.5} />
+                  </a>
+                </div>
               </div>
+
             </div>
-            <div className="bg-slate-50/60 p-6 md:p-8 rounded-2xl border border-slate-100 hover:border-blue-105 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group">
-              <div>
-                <span className="text-blue-500 font-display font-extrabold text-2xl bg-blue-50 w-10 h-10 rounded-xl flex items-center justify-center">#3</span>
-                <h4 className="font-display font-extrabold text-slate-900 mt-5 mb-2 text-base">Immediate Perth-wide Mobility</h4>
-                <p className="text-xs md:text-sm text-slate-500 leading-relaxed">We reside right near Beckenham and support you either in-person or via telehealth. Responsive face-to-face assistance is a call away.</p>
+
+            {/* Right side: High Priority Commitments (the Grid of 3 Cards) */}
+            <div className="lg:col-span-5 flex flex-col gap-6">
+              
+              <div className="bg-slate-50/60 p-6 md:p-7 rounded-2xl border border-slate-150 hover:border-blue-500/25 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group h-fit">
+                <div>
+                  <span className="text-emerald-500 font-display font-extrabold text-xl bg-emerald-50 w-8 h-8 rounded-lg flex items-center justify-center">#1</span>
+                  <h4 className="font-display font-extrabold text-slate-900 mt-4 mb-1 text-base group-hover:text-blue-600 transition-colors">Transparent Budgeting Support</h4>
+                  <p className="text-xs md:text-sm text-slate-500 leading-relaxed mt-1">No double-booking or obscure billing. Every transaction booked on your behalf receives comprehensive documentation oversight.</p>
+                </div>
               </div>
+
+              <div className="bg-slate-50/60 p-6 md:p-7 rounded-2xl border border-slate-150 hover:border-blue-500/25 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group h-fit">
+                <div>
+                  <span className="text-sky-500 font-display font-extrabold text-xl bg-sky-50 w-8 h-8 rounded-lg flex items-center justify-center">#2</span>
+                  <h4 className="font-display font-extrabold text-slate-900 mt-4 mb-1 text-base group-hover:text-blue-600 transition-colors">Zero Locked Support Contracts</h4>
+                  <p className="text-xs md:text-sm text-slate-500 leading-relaxed mt-1">We provide absolute flexibility. If you are not satisfied with our support coordination direction, exit safely with standard notice.</p>
+                </div>
+              </div>
+
+              <div className="bg-slate-50/60 p-6 md:p-7 rounded-2xl border border-slate-150 hover:border-blue-500/25 hover:bg-white hover:shadow-xl transition-all duration-350 flex flex-col justify-between group h-fit">
+                <div>
+                  <span className="text-blue-500 font-display font-extrabold text-xl bg-blue-50 w-8 h-8 rounded-lg flex items-center justify-center">#3</span>
+                  <h4 className="font-display font-extrabold text-slate-900 mt-4 mb-1 text-base group-hover:text-blue-600 transition-colors">Immediate Perth-wide Mobility</h4>
+                  <p className="text-xs md:text-sm text-slate-500 leading-relaxed mt-1">We reside right near Beckenham and support you either in-person or via telehealth. Responsive face-to-face assistance is a call away.</p>
+                </div>
+              </div>
+
             </div>
+
           </div>
         </div>
       </section>
@@ -1816,9 +1911,10 @@ export default function App() {
             </p>
             <p className="text-[11px] text-slate-500 mt-1 max-w-md leading-relaxed">
               Providing specialist alignment and coordination options for NDIS participants throughout Western Australia.
+              This service is operated by Chander Mohan as an independent, Unregistered NDIS Provider (Unregistered Provider No. 4050174610) delivering specialized support coordination for plan-managed and self-managed participants in strict accordance with the NDIS Code of Conduct.
             </p>
             <p className="text-[10px] text-slate-600 pt-1">
-              © {new Date().getFullYear()} Support Coordination Services. All Rights reserved. Built to elite corporate standards.
+              © {new Date().getFullYear()} Support Coordination Services. All Rights reserved. Designed to NDIS Quality and Safeguards Commission standards.
             </p>
           </div>
 
